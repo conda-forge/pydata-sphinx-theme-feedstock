@@ -22,6 +22,9 @@ package:
 source:
   url: https://files.pythonhosted.org/packages/source/p/pydata-sphinx-theme/pydata_sphinx_theme-${{ version }}.tar.gz
   sha256: bc9050daac696ab62c817e324ef29ee43720c2e6068fde809c76a52d4c788ac2
+  attestations:
+    publishers:
+      - github:pydata(1284191)/pydata-sphinx-theme(130237506)
 
 build:
   number: 0
