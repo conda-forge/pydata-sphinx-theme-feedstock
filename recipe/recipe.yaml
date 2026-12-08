@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "0.24.0"
+  version: "0.25.0"
   # build
   nodejs_min: "24.22"
   # run
@@ -21,7 +21,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/p/pydata-sphinx-theme/pydata_sphinx_theme-${{ version }}.tar.gz
-  sha256: bc9050daac696ab62c817e324ef29ee43720c2e6068fde809c76a52d4c788ac2
+  sha256: d007ed48d20bc6a55440a294e3528f019ec33d8a0b129445d8a6ee41b696c706
   attestations:
     publishers:
       - github:pydata(1284191)/pydata-sphinx-theme(130237506)
@@ -34,10 +34,6 @@ build:
       STB_USE_SYSTEM_NODE: "1"
       STB_RELAX_NODE_VERSION_CHECK: "1"
     content:
-      # TODO: upstream issue
-      - if: match(version, "0.24.0.*")
-        then:
-        - ${{ PYTHON }} -c "from pathlib import Path; ppt = Path('pyproject.toml'); ppt.write_text(ppt.read_text().replace('24.21.0', '24.22.2'))"
       - ${{ PYTHON }} -m pip install . -vv --no-deps --no-build-isolation --disable-pip-version-check --check-build-dependencies
 
 requirements:
