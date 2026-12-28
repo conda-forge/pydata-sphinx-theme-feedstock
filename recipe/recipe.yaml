@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "0.25.0"
+  version: "0.26.0"
   # build
   nodejs_min: "24.22"
   # run
@@ -21,7 +21,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/p/pydata-sphinx-theme/pydata_sphinx_theme-${{ version }}.tar.gz
-  sha256: d007ed48d20bc6a55440a294e3528f019ec33d8a0b129445d8a6ee41b696c706
+  sha256: 365ac410e3912cede82bc858d81ba08f569b1933ae8335cda27f558cf49c0f6e
   attestations:
     publishers:
       - github:pydata(1284191)/pydata-sphinx-theme(130237506)
